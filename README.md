@@ -1,5 +1,7 @@
 # Dream Head Soccer
 
+▶️ **[Play the WebGL demo](https://ahsan-rana007.github.io/Dream-Head-Soccer/)**
+
 A 2D head-soccer game built in Unity. Pick your team, control your big-headed player, jump and head the ball past the AI opponent into the net to win the match.
 
 ## Gameplay / Features
